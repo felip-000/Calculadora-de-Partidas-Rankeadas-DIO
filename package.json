@@ -1,0 +1,19 @@
+{
+  "name": "calculadora-de-partidas-rankeadas",
+  "version": "1.0.0",
+  "description": "Calculator for ranked matches",
+  "main": "script.js",
+  "scripts": {
+    "start": "node script.js"
+  },
+  "keywords": [
+    "calculator",
+    "ranked",
+    "matches"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
